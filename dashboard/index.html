@@ -1,15 +1,91 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Token Radar: pre-token protocols ranked by implied value</title>
-<link rel="stylesheet" href="app.css">
-</head>
-<body>
-<a class="skip" href="#board">Skip to the board</a>
-<main id="board" tabindex="-1" aria-busy="true"></main>
-<script src="../data.js"></script>
-<script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Token Radar · Field Notes</title>
+    <link rel="stylesheet" href="app.css">
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <span class="sigil">⌁</span>
+        <div>
+          <small>MAKE.FUN / RESEARCH DESK</small>
+          <h1>Token Radar</h1>
+        </div>
+      </div>
+      <div class="asof" id="asof"></div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">FIELD NOTES <span>·</span> ONCHAIN PROTOCOLS</p>
+          <h2>What might a token be worth<br>if the record holds?</h2>
+          <p class="lede">A TVL-calibrated market cap benchmark for protocols whose snapshot record carries no token. A research aid, not a launch forecast.</p>
+        </div>
+        <div class="metric">
+          <span>LAUNCH LIKELIHOOD</span>
+          <b>unknown</b>
+          <small>No launch evidence in the snapshot</small>
+        </div>
+      </section>
+
+      <nav class="tabs">
+        <a href="#board" id="boardTab">THE BOARD</a>
+        <a href="#model" id="modelTab">MODEL & CHECK</a>
+        <a href="#live" id="liveTab">TRADED REFERENCE</a>
+        <span id="count"></span>
+      </nav>
+
+      <section id="boardView">
+        <div class="toolbar">
+          <label class="search">⌕ <input id="search" placeholder="Search protocol or slug"></label>
+          <select id="category">
+            <option value="">All categories</option>
+          </select>
+          <select id="chain">
+            <option value="">All chains</option>
+          </select>
+          <label class="check"><input id="watch" type="checkbox"> Watchlist only</label>
+          <label class="min">Min TVL
+            <select id="minTvl">
+              <option value="0">Any</option>
+              <option value="50000000">$50m</option>
+              <option value="100000000">$100m</option>
+              <option value="500000000">$500m</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="detail"></div>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-sort="rank">#</th>
+                <th data-sort="name">PROTOCOL</th>
+                <th>CATEGORY</th>
+                <th>CHAIN</th>
+                <th data-sort="tvl_usd">TVL</th>
+                <th data-sort="implied_value_usd">IMPLIED MCAP</th>
+                <th>7D</th>
+                <th>LAUNCH</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <p class="foot">Rank is the base model alone. Change and age are context only. Values are this entry’s claim, conditional on a token existing.</p>
+      </section>
+
+      <section id="modelView" class="panel hidden"></section>
+      <section id="liveView" class="panel hidden"></section>
+    </main>
+
+    <footer>Independent snapshot analysis <span>·</span> records can be incomplete <span>·</span> use your own judgement</footer>
+    <script src="../data.js"></script>
+    <script src="app.js"></script>
+  </body>
 </html>
