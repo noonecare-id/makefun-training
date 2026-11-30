@@ -1,5 +1,9 @@
 # Token Radar — Field Notes
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/noonecare-id/makefun-training/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/noonecare-id/makefun-training/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 An offline research dashboard for the sealed token-radar-01 snapshot.
 It ranks 198 eligible protocols by an implied market-cap benchmark,
 including all 40 house watchlist protocols and 158 additional candidates.
@@ -94,3 +98,7 @@ separate declarations, indented markup, and individual CSS declarations.
 The model, candidate selection, ranking, farm wording, and hash routes are retained.
 See BUILD_NOTES.md for the recomputation and verification method.
 The MIT license and vendored dossier implementation remain unchanged.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
